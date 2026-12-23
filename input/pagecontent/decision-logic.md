@@ -244,7 +244,7 @@ WHO consolidated guidelines on tuberculosis, Module 3: Diagnosis - Rapid diagnos
       <td> 
 Estimated age  ≥ 10 years</td>
       <td>&quot;Symptoms of TB&quot; IN &#x27;Current cough&#x27;, &#x27;Fever of 39 °C or greater&#x27;, &#x27;Weight loss (reported)&#x27;, &#x27;Night sweats&#x27;</td>
-      <td>&quot;C reactive protein test result&quot; ≤ 5 mg/L</td>
+      <td>&quot;C reactive protein test result&quot; &gt; 5 mg/L</td>
       <td>-</td>
       <td>ActivityDefinition</td>
       <td>Screen positive for TB.  Refer for diagnostic evaluation including mWRD &amp; clinical evaluation as indicated.  
@@ -270,13 +270,15 @@ WHO consolidated guidelines on tuberculosis, Module 3: Diagnosis - Rapid diagnos
       <td> 
 Estimated age  ≥ 10 years</td>
       <td>&quot;Symptoms of TB&quot; IN &#x27;Current cough&#x27;, &#x27;Fever of 39 °C or greater&#x27;, &#x27;Weight loss (reported)&#x27;, &#x27;Night sweats&#x27;</td>
-      <td>&quot;C reactive protein test result&quot; &gt; 5 mg/L</td>
+      <td>&quot;C reactive protein test result&quot; ≤ 5 mg/L</td>
       <td>-</td>
       <td>ActivityDefinition</td>
       <td>Screen negative for TB.  Explore alternate diagnosis.  Assess for TPT
 
 Set &quot;TB screening result&quot;=&#x27;Screen negative for TB&#x27;.  If TB prevention services accepted, set &quot;TB prevention services accepted&quot;=True.</td>
-      <td>In PLHIV, diagnostic testing for TB with LF-LAM and other methods is usually considered early on.  
+      <td>Screen negative for TB.  Explore alternate diagnosis.  Assess for TPT.
+
+In PLHIV, diagnostic testing for TB with LF-LAM and other methods is usually considered early on.  
 
 Currently, the c-reative protein cut-off value of &gt; 5 mg/L is recommended, as it is the lowest threshold indicating abnormality in many clinical settings and because it is the most sensitive. At this cut-off, CRP has a similar sensitivity and higher or similar specificity to symptom screening in all subpopulations of adults and adolescents living with HIV tested (Section 5.2.2, 2021 WHO operation handbook on tuberculosis, Module 2: screening).  
 

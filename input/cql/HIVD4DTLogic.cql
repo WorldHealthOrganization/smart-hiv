@@ -108,7 +108,7 @@ define "No C-reactive protein test done":
 define "C-reactive protein at or under 5mg/L":
   exists(
     Elements."C reactive protein test result" O
-      where O.value < 5
+      where O.value <= 5
   )
 
 /*
@@ -152,7 +152,7 @@ LF-LAM can assist TB diagnosis among people with advanced HIV disease (AHD) with
     if "Sequential positive screening algorithm with W4SS and CRP" and "Age 10 or older" and "Has symptoms of TB" and "No C-reactive protein test done"
       then 'Perform C reative protein test.'
       else '',
-    if "Sequential positive screening algorithm with W4SS and CRP" and "Age 10 or older" and "Has symptoms of TB" and "C-reactive protein at or under 5mg/L"
+    if "Sequential positive screening algorithm with W4SS and CRP" and "Age 10 or older" and "Has symptoms of TB" and "C-reactive protein over 5mg/L"
       then 'Screen positive for TB.  Refer for diagnostic evaluation including mWRD & clinical evaluation as indicated.  
 
 In PLHIV, diagnostic testing for TB with LF-LAM and other methods is usually considered early on.  
@@ -161,8 +161,10 @@ Currently, the c-reative protein cut-off value of > 5 mg/L is recommended, as it
 
 LF-LAM can assist TB diagnosis among people with advanced HIV disease (AHD) with symptoms and signs of TB. For inpatients with CD4 count ≤200 cells/mm3, outpatients with CD4 count ≤100 cells/mm3, or individuals with any CD4 count with symptoms of AHD or if seriously ill.'
       else '',
-    if "Sequential positive screening algorithm with W4SS and CRP" and "Age 10 or older" and "Has symptoms of TB" and "C-reactive protein over 5mg/L"
-      then 'In PLHIV, diagnostic testing for TB with LF-LAM and other methods is usually considered early on.  
+    if "Sequential positive screening algorithm with W4SS and CRP" and "Age 10 or older" and "Has symptoms of TB" and "C-reactive protein at or under 5mg/L"
+      then 'Screen negative for TB.  Explore alternate diagnosis.  Assess for TPT.
+
+In PLHIV, diagnostic testing for TB with LF-LAM and other methods is usually considered early on.  
 
 Currently, the c-reative protein cut-off value of > 5 mg/L is recommended, as it is the lowest threshold indicating abnormality in many clinical settings and because it is the most sensitive. At this cut-off, CRP has a similar sensitivity and higher or similar specificity to symptom screening in all subpopulations of adults and adolescents living with HIV tested (Section 5.2.2, 2021 WHO operation handbook on tuberculosis, Module 2: screening).  
 
