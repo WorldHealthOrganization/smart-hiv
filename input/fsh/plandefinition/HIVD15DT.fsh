@@ -5,7 +5,7 @@ Description: "Determine WHO clinical staging of HIV disease in adults, adolescen
 Usage: #definition
 * meta.profile[+] = "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableplandefinition"
 * meta.profile[+] = "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishableplandefinition"
-* library = Canonical(HIVD4DTLogic)
+* library = Canonical(HIVD15DTLogic)
 * extension[+]
   * url = "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability"
   * valueCode = #computable

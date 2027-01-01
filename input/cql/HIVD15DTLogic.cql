@@ -185,7 +185,7 @@ define "Guidance":
     if "WHO HIV clinical stage 3"
       then 'WHO HIV clinical stage 3'
       else '',
-    if "WHO HIV clinical stage 3"
+    if "WHO HIV clinical stage 4"
       then 'WHO HIV clinical stage 4'
       else ''
   })
