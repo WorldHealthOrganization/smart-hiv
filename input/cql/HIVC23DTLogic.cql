@@ -50,8 +50,8 @@ define "Suspected exposure to HIV within 72 hours":
   exists(
     Elements."Date/time of suspected exposure to HIV B.DE14" O
       where FHIRHelpers.ToInteger(O.value) < 72
-        or O.value < Today + 72 hours
-        or O.value.end < Today + 72 hours
+        or (O.value <= Now() and O.value >= Now() - 72 hours)
+        or (O.value.end <= Now() and O.value.end >= Now() - 72 hours)
   )
 
 /*
